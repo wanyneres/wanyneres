@@ -7,8 +7,8 @@
 
 
 - 📔 Estudante de Ciência da Computação (UnB)
-- 💻 Estagiária no Ministério da Fazenda
-- 🎀 Integrante do Meninas.comp, ACM-W UnB e CJR
+- 💻 Estagiária na Radix Engenharia e Desenolvimento de Software
+- 🎀 Integrante do Meninas.comp
 - ✉️ Contate-me no email: ericaneres06@gmail.com
 
 ### 🤖 Languages ​​and Technologies
